@@ -6,15 +6,15 @@ For the server instructions go here
 
 **Running the client**
 Downloading and running the client
-[Download and run](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client)
+[Download and run](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client/wiki/Install-instructions)
 
 **UML Diagrams**
 Different UML diagrams of the project
-[UML, Use Case & Sequence](https://www.lucidchart.com/documents/edit/02b2b4d6-f6da-43cd-be81-c5cca417bd79/0?shared=true&)
+[UML, Use Case & Sequence](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/UML-Diagram)
 
 **Communication protocol**
 Client and server commands, with protocol
-[Communication and commands](lolololol)
+[Communication and commands](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client/wiki/Commands-and-Protocol)
 
 **Documentation**
 Below is the documentation for the classes included in the project
