@@ -19,8 +19,13 @@ Client and server commands, with protocol
 **Documentation**
 Below is the documentation for the classes included in the project
 [Client.java](line)
+
 [GUIConstants.java](link)
+
 [Player.java](lol)
+
 [GUI.java](lenk)
+
 [UIThread.java](lol)
+
 [IThread](lol)
