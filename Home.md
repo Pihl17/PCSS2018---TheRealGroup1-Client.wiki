@@ -2,7 +2,7 @@ Welcome to the PCSS2018---TheRealGroup1-Client wiki!
 
 **Getting started**
 For the server instructions go here
-[Server Link](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server)
+[Server Link](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki)
 
 **Running the client**
 Downloading and running the client
