@@ -21,9 +21,9 @@ TextField chatField
 
 Button sendButton
 
-Player player
+[Player](Player) player
 
-ArrayList<Player> others
+[ArrayList<Player>](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html) others
 
 
 #### Methods:
