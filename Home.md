@@ -28,3 +28,5 @@ Below is the documentation for the classes included in the project
 [UIThread.java](UIThread)
 
 [IThread](IThread)
+
+[Main](Main)
