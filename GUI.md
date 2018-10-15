@@ -27,7 +27,7 @@ ArrayList<Player> others
 
 
 #### Methods:
-public void start(Stage stage) throws Exception: 
+public void start(Stage stage) throws Exception:  
 Overriden method from Application class. Sets up the mainScene variable and adds it to the stage before calling it's show method. An object of the [IThread](IThread) class' then started.
 
 public [GridPane](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/GridPane.html) ChatPane():  
