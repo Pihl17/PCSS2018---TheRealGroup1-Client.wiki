@@ -1,5 +1,6 @@
-public class GUI extends [Application](https://docs.oracle.com/javase/8/javafx/api/javafx/application/Application.html) implements [GUIConstants](GUIConstants)
-
+public class GUI  
+extends [Application](https://docs.oracle.com/javase/8/javafx/api/javafx/application/Application.html)  
+implements [GUIConstants](GUIConstants)  
 Found in package Client.GUI
 
 Class used to set up, display and update the GUI window.
