@@ -21,8 +21,6 @@ Below is the documentation for the classes included in the project
 
 [Client.java](Client)
 
-[GUIConstants.java](GUIConstants)
-
 [Player.java](Player)
 
 [GUI.java](GUI)
