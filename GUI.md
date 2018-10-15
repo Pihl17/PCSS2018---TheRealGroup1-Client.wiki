@@ -2,10 +2,10 @@ public class GUI extends [Application](https://docs.oracle.com/javase/8/javafx/a
 
 Found in package Client.GUI
 
-(Short description of class)
+Class used to set up, display and update the GUI window.
 
 #### Variables:
-JFXPanel jfxPanel
+[JFXPanel](https://docs.oracle.com/javase/8/javafx/api/javafx/embed/swing/JFXPanel.html) jfxPanel
 
 [GridPane](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/GridPane.html) gridPane
 
@@ -13,13 +13,13 @@ JFXPanel jfxPanel
 
 [GridPane](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/GridPane.html) chatPane
 
-Scene mainScene
+[Scene](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/Scene.html) mainScene
 
-VBox chatlog
+[VBox](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/VBox.html) chatlog
 
-TextField chatField
+[TextField](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/TextField.html) chatField
 
-Button sendButton
+[Button](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Button.html) sendButton
 
 [Player](Player) player
 
@@ -27,26 +27,37 @@ Button sendButton
 
 
 #### Methods:
-public void start(Stage stage) throws Exception:  
+public void start([Stage](https://docs.oracle.com/javase/8/javafx/api/javafx/stage/Stage.html) stage) throws Exception  
 Overriden method from Application class. Sets up the mainScene variable and adds it to the stage before calling it's show method. An object of the [IThread](IThread) class' then started.
 
-public [GridPane](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/GridPane.html) ChatPane():  
+public [GridPane](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/GridPane.html) ChatPane()  
+Sets up the pane for the chatlog, chatField and sendButton, returning it as a GridPane.
 
+public void SetUpChatlog()  
+Adds empty Labels into the chat based on the CHAT_MAX_LOGS constant found in [GUIConstants](GUIConstants).
 
-public void SetUpChatlog()
+public [TextField](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/TextField.html) ChatField()  
+Sets up and returns the chatField variable.
 
-public TextField ChatField()
+public [Button](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Button.html) StartButton()  
+Sets up and returns the button for starting a game.
 
-public Button StartButton()
+public [Button](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Button.html) SendButton()  
+Sets up and returns the button for sending chat messages.
 
-public Button SendButton()
+public void SendToChat([TextField](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/TextField.html) field)  
+Sends what is written in the TextField argument as a String to the server, unless it's empty or starts with "/avatar ".
 
-public void SendToChat(TextField field)
+public void AddToChat([Label](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Label.html)... labels)  
+Adds the labels to the chat, while removing old logs.
 
-public void AddToChat([Label](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Label.html)... labels)
+public void SetChat([Label](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Label.html)... labels)  
+Calls the chatlog.getChildren().setAll() with labels as the argument.
 
-public void SetChat([Label](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Label.html)... labels)
+public [GridPane](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/GridPane.html) CreateGrid()  
+Sets up and returns the gridPane. This method also sets up the event filter that awaits and reacts on mouse clicks.
 
-public [GridPane](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/GridPane.html) CreateGrid()
-
-public void movePlayer(String output)
+public void movePlayer(String output)  
+Changes or adds an avatar based on the position.  
+Awaits a String of the structure "id x y a", with id being the user's id, x and y being the coordinates, and a being an int that represents the avatar.  
+If no player with the id exists, then will a new one be constructed with it.
