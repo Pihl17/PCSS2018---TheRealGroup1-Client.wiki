@@ -12,6 +12,10 @@ Downloading and running the client
 Different UML diagrams of the project
 [UML, Use Case & Sequence](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/UML-Diagram)
 
+**Scrum**
+For the Scrum process
+[Scrum](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Scrum)
+
 **Communication protocol**
 Client and server commands, with protocol
 [Communication and commands](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client/wiki/Commands-and-Protocol)
