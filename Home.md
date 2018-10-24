@@ -10,7 +10,7 @@ Downloading and running the client
 
 **UML Diagrams**
 Different UML diagrams of the project
-[UML, Use Case & Sequence](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/UML-Diagram)
+[UML, Use Case & Sequence](UML)
 
 **Scrum**
 For the Scrum process
