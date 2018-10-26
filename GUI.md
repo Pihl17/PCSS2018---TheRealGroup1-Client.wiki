@@ -16,4 +16,5 @@ implements GUIConstants
 |void|AddToChat(Label... labels)|Adds the labels to the chat, while removing old logs.|
 |void|SetChat(Label... labels)|Calls the chatlog.getChildren().setAll() with labels as the argument.|
 |GridPane|CreateGrid()|Sets up and returns the gridPane. This method also sets up the event filter that awaits and reacts on mouse clicks.|
+|void|setLocation(int rows, int columns, GridPane gridPane, int x, int y, Label avatar)|Moves the specified avatar to the x and y coordinates on the grid, if the avatar's not there, then will a new one be made at the location.|
 |void|movePlayer(String output)|Changes or adds an avatar based on the position. Awaits a String of the structure "id x y a", with id being the user's id, x and y being the coordinates, and a being an int that represents the avatar. If no player with the id exists, then will a new one be constructed with it.|
