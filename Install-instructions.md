@@ -19,6 +19,7 @@ An example could be; `java -jar Client.jar 127.0.0.1 8080`
 * `Download` the `Client.jar` binary from the release [here](https://github.com/Pihl17/PCSS2018---TheRealGroup1-Client/releases)<br>
 * Setup the configuration, remember to add the `ip` and `port` arguments as the first and second<br>
 An example for the arguments could be; `127.0.0.1 8080`
+* Run the .jar File.
 
 ## Installing the Server
 See [Server installation & run](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Install-instructions) for the Server instructions
