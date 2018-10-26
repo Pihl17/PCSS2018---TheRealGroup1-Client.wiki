@@ -21,4 +21,4 @@ An example could be; `java -jar Client.jar 127.0.0.1 8080`
 An example for the arguments could be; `127.0.0.1 8080`
 
 ## Installing the Server
-See [Client installation & run](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Install-instructions) for the Server instructions
+See [Server installation & run](https://github.com/DefaultV/PCSS2018---TheRealGroup1-Server/wiki/Install-instructions) for the Server instructions
