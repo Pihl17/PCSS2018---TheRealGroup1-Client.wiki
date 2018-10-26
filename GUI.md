@@ -8,7 +8,7 @@ implements GUIConstants
 |-|-|-|
 |void|start(Stage stage)|Overriden method from Application class. Sets up the mainScene variable and adds it to the stage before calling it's show method. An object of the IThread class' then started. Throws Exception.|
 |GridPane|ChatPane()|Sets up the pane for the chatlog, chatField and sendButton, returning it as a GridPane.|
-|void|etUpChatlog()|Adds empty Labels into the chat based on the CHAT_MAX_LOGS constant found in GUIConstants.|
+|void|SetUpChatlog()|Adds empty Labels into the chat based on the CHAT_MAX_LOGS constant found in GUIConstants.|
 |TextField|ChatField()|Sets up and returns the chatField variable.|
 |Button|StartButton()|Sets up and returns the button for starting a game.|
 |Button|SendButton()|Sets up and returns the button for sending chat messages.|
